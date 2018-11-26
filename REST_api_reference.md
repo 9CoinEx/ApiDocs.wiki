@@ -1,3 +1,8 @@
+# API Reference
+**文档中涉及到`accessKey`需要在9coin官网申请**
+
+**`symbol` 规则：<br>** 基础币种+计价币种。如`BTC/USDT`
+
 ## 接口列表
 | 接口数据类型 | 请求方法 | 类型     | 描述  | 需要验签  |
 | ------------ | ----- | ------ | ----- | ----- |
@@ -57,8 +62,8 @@
 
 |参数名|类型|说明|
 |:-----  |:-----|-----                           |
-|currencyId |int   |主币种id |
-|tradeCurrencyId |int   |基础币种id |
+|currencyId |int   |基础币种id |
+|tradeCurrencyId |int   |计价币种id |
 |cyId |int   |交易对id |
 |cyMark |String  |主币种名称 |
 |currencyMark |String  |交易对名称 |
@@ -407,8 +412,8 @@
 |参数名|类型|是否必须|描述|默认|取值范围|
 |:----    |:-------|:---    |:--- |---|------      |
 |accessKey    |String |true| 用户申请的accessKey |    |    | 
-|currencyId    |String |true| 主币种id |    |    | 
-|currencyTradeId |String |true |基础币种id  |   |  |
+|currencyId    |String |true| 基础币种id |    |    | 
+|currencyTradeId |String |true |计价币种id  |   |  |
 |startDate    |String |true|开始日期  |    | yyyy-MM-dd   |
 |endDate    |String |true| 结束日期 |    |  yyyy-MM-dd    | 
 |pageNum    |String |true| 起始页数 |    | 1 开始  | 
@@ -483,8 +488,8 @@
 |pageSize |String |true|记录条数  |    | 1开始   | 
 |startDate |String |true |开始日期   |   | yyyy-MM-dd |
 |endDate |String |true|结束日期 |    |  yyyy-MM-dd  | 
-|currencyId |String |true |主币种id   |   |  |
-|currencyTradeId |String |true|  基础币种id|    |    | |
+|currencyId |String |true |基础币种id   |   |  |
+|currencyTradeId |String |true|  计价币种id|    |    | |
 
  **返回示例**
 
@@ -534,8 +539,8 @@
 | money | number| 总金额|
 | percentPrice | number| 成交均价 |
 | price | number| 价格 |
-| currencyId | int| 主币种id |
-| currencyTradeId | int| 基础币种id |
+| currencyId | int| 基础币种id |
+| currencyTradeId | int| 计价币种id |
 | cyMark | string| 交易对名称 |
 | tradeId | int| 交易id |
 | memberId | int| 用户id |
@@ -690,8 +695,8 @@
 |accessKey    |String |true|用户申请的accesskey  |    |    | 
 |price    |String |true|  价格|    |  小数位不超过8位  | 
 |num |String |true |数量   |   | 小数位不超过8位 |
-|currencyId    |String |true| 主币种id |    |    | 
-|currencyTradeId    |String |true|  基础交易币种id|    |    | 
+|currencyId    |String |true| 基础币种id |    |    | 
+|currencyTradeId    |String |true|  计价币种id|    |    | 
 |type    |String |true| 交易类型|    |   buy,sell | 
 
  **返回示例**
