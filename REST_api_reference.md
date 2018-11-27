@@ -17,7 +17,7 @@
 | 用户订单信息       | [GET /api/order/historyTrade](#获取历史成交)   | GET | 历史成交（单个symbol）  |Y |
 | 系统信息       | [GET /api/common/getCurrentTime](#获取系统当前时间)   | GET | 查询当前系统时间  |N |
 |账户信息	|[GET /api/account/balance](#获取个人资产)    |	GET| 查询用户资产| Y|
-|账户信息	|[GET /api/deposit-withdraw/record](充提币记录)  |GET|充提币记录(单个symbol)	|Y|
+|账户信息	|[GET /api/deposit-withdraw/record](#充提币记录)  |GET|充提币记录(单个symbol)	|Y|
 |交易	|[POST /api/order/addOrder](#挂单)  |POST|	挂单	|Y|
 |交易	|[POST /api/order/cancelOrder](#撤销订单)  |POST|	按orderid撤销一个订单	|Y|
 
