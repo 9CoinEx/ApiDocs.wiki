@@ -6,20 +6,20 @@
 ## 接口列表
 | 接口数据类型 | 请求方法 | 类型     | 描述  | 需要验签  |
 | ------------ | ----- | ------ | ----- | ----- |
-| 交易品种信息      | [GET /api/common/getAllSymbol](#获取所有币种交易对)  | GET | 所有币种交易对  | N |
-| 市场行情       | [GET /api/getKline](#获取k线数据)  | GET | k线数据  | N |
-| 市场行情       | [GET /api/market/quotation](#获取交易行情)  | GET | 全部symbol的交易行情 | N |
+| 交易品种信息      | [GET /api/common/getAllSymbol](#获取所有币种交易对)   | GET | 所有币种交易对  | N |
+| 市场行情       | [GET /api/getKline](#获取k线数据)   | GET | k线数据  | N |
+| 市场行情       | [GET /api/market/quotation](#获取交易行情)   | GET | 全部symbol的交易行情 | N |
 | 市场行情       | [GET /api/market/buy-depth](#买盘深度)  | GET | 买盘深度行情（单个symbol） | N |
-| 市场行情       | [GET /api/market/sell-depth](#卖盘深度)  | GET | 卖盘深度行情（单个symbol）| N |
-| 市场行情       | [GET /api/market/buy_sell-depth](#买卖盘深度)  | GET | 买卖盘深度行情（单个symbol） | N |
-| 用户订单信息       | [GET /api/order/orders/now](#获取当前委托)  | GET | 当前委托（单个symbol）  |Y |
+| 市场行情       | [GET /api/market/sell-depth](#卖盘深度)   | GET | 卖盘深度行情（单个symbol）| N |
+| 市场行情       | [GET /api/market/buy_sell-depth](#买卖盘深度)   | GET | 买卖盘深度行情（单个symbol） | N |
+| 用户订单信息       | [GET /api/order/orders/now](#获取当前委托)   | GET | 当前委托（单个symbol）  |Y |
 | 用户订单信息       | [GET /api/order/orders/history](#获取历史委托)  | GET | 历史委托（单个symbol）  |Y |
-| 用户订单信息       | [GET /api/order/historyTrade](#获取历史成交)  | GET | 历史成交（单个symbol）  |Y |
-| 系统信息       | [GET /api/common/getCurrentTime](#获取系统当前时间)  | GET | 查询当前系统时间  |N |
-|账户信息	|[GET /api/account/balance](#获取个人资产)|	GET| 查询用户资产| Y|
-|账户信息	|[GET /api/deposit-withdraw/record](充提币记录)|GET|充提币记录(单个symbol)	|Y|
-|交易	|[POST /api/order/addOrder](#挂单)|POST|	挂单	|Y|
-|交易	|[POST /api/order/cancelOrder](#撤销订单)|POST|	按orderid撤销一个订单	|Y|
+| 用户订单信息       | [GET /api/order/historyTrade](#获取历史成交)   | GET | 历史成交（单个symbol）  |Y |
+| 系统信息       | [GET /api/common/getCurrentTime](#获取系统当前时间)   | GET | 查询当前系统时间  |N |
+|账户信息	|[GET /api/account/balance](#获取个人资产)    |	GET| 查询用户资产| Y|
+|账户信息	|[GET /api/deposit-withdraw/record](充提币记录)  |GET|充提币记录(单个symbol)	|Y|
+|交易	|[POST /api/order/addOrder](#挂单)  |POST|	挂单	|Y|
+|交易	|[POST /api/order/cancelOrder](#撤销订单)  |POST|	按orderid撤销一个订单	|Y|
 
 ## 市场行情
 ### 获取所有币种交易对
