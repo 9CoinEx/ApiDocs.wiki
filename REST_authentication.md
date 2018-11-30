@@ -8,11 +8,11 @@
 
 * 方法请求地址 即访问服务器地址：9coin.pro后面跟上方法名，比如9coin.pro/api/order/orders。
 
-* API 访问密钥（accessKey） 您申请的 APIKEY 中的AccessKey。
+* API 访问密钥（accessKey） 您申请的 APIKEY 中的accessKey。
 
-* SecretKey 公钥加密参数。
+* cipherText 公钥加密的参数密文。
 
-* 签名（SignatureMethod） 用户计算签名的基于哈希的协议，此处使用 HmacSHA256，签名计算得出的值，用于确保签名有效和未被篡改。。
+* 签名（signature） 用户计算签名的基于哈希的协议，此处使用 HmacSHA256，签名计算得出的值，用于确保签名有效和未被篡改。
 
 例：
 ```
