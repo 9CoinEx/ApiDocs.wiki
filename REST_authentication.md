@@ -6,7 +6,7 @@
 ## 合法请求结构
 基于安全考虑，需要验证身份的请求都必须进行签名运算，请求参数使用Rsa非对称加密算法生成的公钥加密服务端私钥解密，公私钥使用Base64编码。一个合法的请求由以下几部分组成：
 
-* 方法请求地址 即访问服务器地址：9coin.pro后面跟上方法名，比如9coin.pro/api/order/orders/now。
+* 方法请求地址 即访问服务器地址：api.9coin.pro后面跟上方法名，比如api.9coin.pro/api/order/orders/now。
 
 * API 访问密钥（accessKey） 您申请的 APIKEY 中的accessKey。
 
@@ -16,7 +16,7 @@
 
 例：
 ```
-https://9coin.pro/api/order/orders/now?
+https://api.9coin.pro/api/order/orders/now?
 accessKey=a23xxxxxx99xxxxxx84xxxxxx7xxxx
 &cipherText=DxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxCd9xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxzZxxxxxxxxxxxatQ=
 &signature=calculated value
@@ -30,7 +30,7 @@ API 请求在通过 Internet 发送的过程中极有可能被篡改。为了确
 因为使用 HmacSHA256 进行签名计算时，使用不同内容计算得到的结果会完全不同。所以在进行签名计算前，请先对请求进行规范化处理。下面以查询当前委托请求为例进行说明
 
 ```
-https://9coin.pro/api/order/orders/now?
+https://api.9coin.pro/api/order/orders/now?
 accessKey=a23xxxxxx99xxxxxx84xxxxxx7xxxx
 &pageSize=12
 &pageNum=1
@@ -74,5 +74,5 @@ MoUAZgaT3axW1a3/v4Rm6rPb8+pwsHTBS/CUo0jrKC3b6XgZRYXh/i2HzfIEpxycWLI7LBOo53SHm+D4
 
 最终，发送到服务器的 API 请求应该为：
 ```
-https://9coin.pro/api/order/orders/now?accessKey=a23xxxxxx99xxxxxx84xxxxxx7xxxx&cipherText=aQTIk0sc9uDIZ%2BDsAx7glLqNm6m6Tuk2ldhMOUNKHgUApI7cYDFl6YmuVguOLfjHVeg48peucIYdM81Wciz0iwKgqryT9dshp0/8ZdF8b0Ogmw08V0ac=&signature=9f2ca5d691a0400b45cbf7a7050942c95b2a9021a5817a62e1e526
+https://api.9coin.pro/api/order/orders/now?accessKey=a23xxxxxx99xxxxxx84xxxxxx7xxxx&cipherText=aQTIk0sc9uDIZ%2BDsAx7glLqNm6m6Tuk2ldhMOUNKHgUApI7cYDFl6YmuVguOLfjHVeg48peucIYdM81Wciz0iwKgqryT9dshp0/8ZdF8b0Ogmw08V0ac=&signature=9f2ca5d691a0400b45cbf7a7050942c95b2a9021a5817a62e1e526
 ```
