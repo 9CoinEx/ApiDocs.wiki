@@ -25,7 +25,7 @@
 ### 获取所有币种交易对
 
 **请求URL：** 
-- ` https://xx.com/api/common/getAllSymbol`
+- ` https://api.9coin.pro/api/common/getAllSymbol`
   
 **请求方式：**
 - GET
@@ -72,7 +72,7 @@
 ### 获取k线数据
 
 **请求URL：** 
-- ` https://xx.com/api/getKline`
+- ` https://api.9coin.pro/api/getKline`
   
 **请求方式：**
 - GET
@@ -129,7 +129,7 @@
 ### 获取交易行情
 
 **请求URL：** 
-- ` https://xx.com/api/market/quotation`
+- ` https://api.9coin.pro/api/market/quotation`
   
 **请求方式：**
 - GET
@@ -186,7 +186,7 @@
 ### 买盘深度
 
 **请求URL：** 
-- ` https://xx.com/api/market/buy-depth`
+- ` https://api.9coin.pro/api/market/buy-depth`
   
 **请求方式：**
 - GET
@@ -230,7 +230,7 @@
 ### 卖盘深度
 
 **请求URL：** 
-- ` https://xx.com/api/market/sell-depth`
+- ` https://api.9coin.pro/api/market/sell-depth`
   
 **请求方式：**
 - GET
@@ -274,7 +274,7 @@
 ### 买卖盘深度
 
 **请求URL：** 
-- ` https://xx.com/api/market/buy_sell-depth`
+- ` https://api.9coin.pro/api/market/buy_sell-depth`
   
 **请求方式：**
 - GET
@@ -327,7 +327,7 @@
 ### 获取当前委托
 
 **请求URL：** 
-- ` https://xx.com/api/order/orders/now`
+- ` https://api.9coin.pro/api/order/orders/now`
   
 **请求方式：**
 - GET
@@ -402,7 +402,7 @@
 ### 获取历史委托
 
 **请求URL：** 
-- ` https://xx.com/api/order/orders/history`
+- ` https://api.9coin.pro/api/order/orders/history`
   
 **请求方式：**
 - GET
@@ -474,7 +474,7 @@
 ### 获取历史成交
 
 **请求URL：** 
-- ` https://xx.com/api/order/historyTrade`
+- ` https://api.9coin.pro/api/order/historyTrade`
   
 **请求方式：**
 - GET
@@ -549,7 +549,7 @@
 ### 获取系统当前时间
 
 **请求URL：** 
-- ` https://xx.com/api/common/getCurrentTime`
+- ` https://api.9coin.pro/api/common/getCurrentTime`
   
 **请求方式：**
 - GET
@@ -576,7 +576,7 @@
 ### 获取个人资产
 
 **请求URL：** 
-- ` https://xx.com/api/account/balance`
+- ` https://api.9coin.pro/api/account/balance`
   
 **请求方式：**
 - GET
@@ -626,7 +626,7 @@
 ### 充提币记录
 
 **请求URL：** 
-- ` https://xx.com/api/deposit-withdraw/record`
+- ` https://api.9coin.pro/api/deposit-withdraw/record`
   
 **请求方式：**
 - GET
@@ -683,7 +683,7 @@
 ### 挂单
 
 **请求URL：** 
-- ` https://xx.com/api/order/addOrder`
+- ` https://api.9coin.pro/api/order/addOrder`
   
 **请求方式：**
 - POST
@@ -712,7 +712,7 @@
 ### 撤销订单
 
 **请求URL：** 
-- ` https://xx.com/api/order/cancelOrder`
+- ` https://api.9coin.pro/api/order/cancelOrder`
   
 **请求方式：**
 - POST
