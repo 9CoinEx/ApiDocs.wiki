@@ -2,7 +2,7 @@
 
 ### 访问地址
 
-api请求地址： https://9coin.pro/api
+api请求地址： https://api.9coin.pro
 
 
 * POST请求头信息中必须声明 Content-Type:application/json;GET请求头信息中必须声明 Content-Type:application/x-www-form-urlencoded。(汉语用户建议设置 Accept-Language:zh-cn)
